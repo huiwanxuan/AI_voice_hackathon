@@ -1,0 +1,12 @@
+# 哪吒全景图 storybook
+- [x] Preview-only self-check: fixed mobile map contrast, nested Escape handling, keyboard focus and Enter-to-send; verified narration without device speech, small-phone four-language reading and 19 tests without publishing
+- [x] Confirmed book name, watercolor welcome, brief and language controls
+- [x] Twenty canonical scenes, four highlights, page turns, map, narration
+- [x] Inworld story generation, safe private key setup and retained text-only reading
+- [x] Repair omitted requested story languages; 17 tests pass and real four-language creation verified on every quick-tale page
+- [x] Fixed long-story creation and verified all twenty scenes, eighty language passages, scene order and restart; nineteen tests pass
+- [x] GPT Live relay, Inworld recording backup and typed Nezha questions
+- [x] Six passing tests, desktop/mobile reading checks and setup documentation
+- [ ] New illustrations: Inworld requires an account payment method
+- [ ] Audible GPT Live: sandbox ICE times out; verify on a phone with microphone permission
+- [ ] Cantonese/Malay provider narration: no matching Inworld voices; installed device voices supported
